@@ -1,2 +1,2 @@
 # first-repository-
-This is my first repo.
+This is my first trial repo.
